@@ -1,0 +1,24 @@
+# Divine Boost ability
+cooldown-seconds: 8
+# Forward speed of the boost (a firework rocket is about 1.5)
+boost-strength: 1.8
+# How long the boost keeps accelerating you, in ticks (20 ticks = 1 second)
+boost-ticks: 15
+# How long the golden wings stay visible behind you, in ticks
+wings-ticks: 14
+
+# How the ability is triggered while gliding with the Wings equipped.
+# Right-click is ignored while holding a firework rocket so rockets keep working.
+activation:
+  right-click: true
+  swap-key: true      # the "swap item with offhand" key (default F)
+
+# Celestial Wings never break if true
+unbreakable: true
+
+# Crafting recipe (needs a server restart to change):
+#   _ N _
+#   G E G      N = Nether Star, G = Gold Block, E = Elytra, F = Feather
+#   F _ F
+recipe:
+  enabled: true

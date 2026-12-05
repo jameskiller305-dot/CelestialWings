@@ -1,0 +1,19 @@
+name: CelestialWings
+version: '${project.version}'
+main: dev.celestialwings.CelestialWingsPlugin
+api-version: '1.21'
+description: Celestial Wings - a heavenly elytra with the Divine Boost ability.
+author: CelestialWings
+commands:
+  celestialwings:
+    description: Admin command for Celestial Wings
+    usage: /<command> give [player] | reload
+    aliases: [cwings]
+    permission: celestialwings.admin
+permissions:
+  celestialwings.admin:
+    description: Give Celestial Wings and reload the config
+    default: op
+  celestialwings.use:
+    description: Use the Divine Boost ability
+    default: true
